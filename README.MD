@@ -1,5 +1,7 @@
 # sudoku-generator
 
+**Play the browser game:** [jakecushway.ca/sudoku](https://www.jakecushway.ca/sudoku)
+
 Three self-contained Sudoku generators — a command-line version, a desktop GUI, and a browser game. Each file runs on its own; there's no shared package or build step.
 
 All three build puzzles the same way: generate a complete, valid solution with randomized backtracking, then strip cells back out. Two of them verify that what's left still has exactly one solution.
